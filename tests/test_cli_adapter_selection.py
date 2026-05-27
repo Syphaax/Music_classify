@@ -19,6 +19,9 @@ def _config(mode: str) -> AppConfig:
         adapter_mode=mode,
         netease_base_url="http://127.0.0.1:3000",
         netease_request_timeout_seconds=10.0,
+        metadata_provider="cache",
+        musicbrainz_base_url="https://musicbrainz.org/ws/2",
+        musicbrainz_user_agent="MusicClassify/0.1.0",
     )
 
 

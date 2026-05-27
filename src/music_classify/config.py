@@ -18,6 +18,9 @@ class AppConfig:
     adapter_mode: str
     netease_base_url: str
     netease_request_timeout_seconds: float
+    metadata_provider: str
+    musicbrainz_base_url: str
+    musicbrainz_user_agent: str
 
 
 def load_config(path: Path) -> AppConfig:
@@ -26,6 +29,8 @@ def load_config(path: Path) -> AppConfig:
     fixtures = data["fixtures"]
     adapter = data.get("adapter", {})
     netease_http = adapter.get("netease_http", {})
+    metadata = data.get("metadata", {})
+    musicbrainz = metadata.get("musicbrainz", {})
     return AppConfig(
         database_path=Path(data["database_path"]),
         taxonomy_path=Path(data["taxonomy_path"]),
@@ -39,6 +44,13 @@ def load_config(path: Path) -> AppConfig:
         netease_base_url=str(netease_http.get("base_url", "http://127.0.0.1:3000")),
         netease_request_timeout_seconds=float(
             netease_http.get("request_timeout_seconds", 10.0)
+        ),
+        metadata_provider=str(metadata.get("provider", "cache")),
+        musicbrainz_base_url=str(
+            musicbrainz.get("base_url", "https://musicbrainz.org/ws/2")
+        ),
+        musicbrainz_user_agent=str(
+            musicbrainz.get("user_agent", "MusicClassify/0.1.0")
         ),
     )
 

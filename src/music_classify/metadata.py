@@ -1,16 +1,22 @@
 import json
 from pathlib import Path
-from typing import Any
+from typing import Any, Protocol
 
-from music_classify.models import SourceTag
+from music_classify.models import Song, SourceTag
 
 
-class MetadataCache:
+class MetadataCollector(Protocol):
+    def get_tags(self, song: Song) -> list[SourceTag]:
+        pass
+
+
+class CacheMetadataCollector:
     def __init__(self, cache_path: Path):
         self.cache_path = cache_path
         self._data = self._load()
 
-    def get_tags(self, netease_id: int) -> list[SourceTag]:
+    def get_tags(self, song: Song | int) -> list[SourceTag]:
+        netease_id = song.netease_id if isinstance(song, Song) else song
         entries = self._data.get(str(netease_id), [])
         return [_parse_tag(entry) for entry in entries]
 
@@ -29,3 +35,6 @@ def _parse_tag(entry: dict[str, Any]) -> SourceTag:
         tag=str(entry["tag"]),
         weight=float(entry["weight"]),
     )
+
+
+MetadataCache = CacheMetadataCollector
