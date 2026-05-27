@@ -1,0 +1,41 @@
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+
+@dataclass(frozen=True)
+class AppConfig:
+    database_path: Path
+    taxonomy_path: Path
+    liked_fixture_path: Path
+    metadata_cache_path: Path
+    genre_playlist_prefix: str
+    auto_sync_threshold: float
+    review_threshold: float
+    dry_run: bool
+
+
+def load_config(path: Path) -> AppConfig:
+    data = _load_yaml(path)
+    thresholds = data["thresholds"]
+    fixtures = data["fixtures"]
+    return AppConfig(
+        database_path=Path(data["database_path"]),
+        taxonomy_path=Path(data["taxonomy_path"]),
+        liked_fixture_path=Path(fixtures["liked_songs"]),
+        metadata_cache_path=Path(fixtures["metadata_cache"]),
+        genre_playlist_prefix=str(data["genre_playlist_prefix"]),
+        auto_sync_threshold=float(thresholds["auto_sync"]),
+        review_threshold=float(thresholds["review"]),
+        dry_run=bool(data["dry_run"]),
+    )
+
+
+def _load_yaml(path: Path) -> dict[str, Any]:
+    with path.open("r", encoding="utf-8") as handle:
+        loaded = yaml.safe_load(handle)
+    if not isinstance(loaded, dict):
+        raise ValueError(f"Config file must contain a mapping: {path}")
+    return loaded

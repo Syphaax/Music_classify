@@ -1,0 +1,276 @@
+genres:
+  - name: house
+    playlist_name: "Genre - House"
+    family: electronic
+    aliases: [house music, classic house]
+    negative_tags: []
+  - name: deep house
+    playlist_name: "Genre - Deep House"
+    family: electronic
+    aliases: [deep-house]
+    negative_tags: []
+  - name: tech house
+    playlist_name: "Genre - Tech House"
+    family: electronic
+    aliases: [tech-house]
+    negative_tags: []
+  - name: garage
+    playlist_name: "Genre - Garage"
+    family: electronic
+    aliases: [uk garage, 2-step, two step garage]
+    negative_tags: []
+  - name: breakbeat
+    playlist_name: "Genre - Breakbeat"
+    family: electronic
+    aliases: [breaks, broken beat]
+    negative_tags: []
+  - name: drum and bass
+    playlist_name: "Genre - Drum And Bass"
+    family: electronic
+    aliases: [dnb, drum & bass, jungle]
+    negative_tags: []
+  - name: ambient
+    playlist_name: "Genre - Ambient"
+    family: ambient
+    aliases: [ambient music, atmospheric]
+    negative_tags: []
+  - name: downtempo
+    playlist_name: "Genre - Downtempo"
+    family: electronic
+    aliases: [down tempo, chillout]
+    negative_tags: []
+  - name: trip hop
+    playlist_name: "Genre - Trip Hop"
+    family: electronic
+    aliases: [trip-hop, bristol sound]
+    negative_tags: []
+  - name: idm
+    playlist_name: "Genre - IDM"
+    family: electronic
+    aliases: [intelligent dance music]
+    negative_tags: []
+  - name: trance
+    playlist_name: "Genre - Trance"
+    family: electronic
+    aliases: [progressive trance]
+    negative_tags: []
+  - name: techno
+    playlist_name: "Genre - Techno"
+    family: electronic
+    aliases: [detroit techno]
+    negative_tags: []
+  - name: electro
+    playlist_name: "Genre - Electro"
+    family: electronic
+    aliases: [electro funk]
+    negative_tags: []
+  - name: future garage
+    playlist_name: "Genre - Future Garage"
+    family: electronic
+    aliases: [future-garage]
+    negative_tags: []
+  - name: uk bass
+    playlist_name: "Genre - UK Bass"
+    family: electronic
+    aliases: [bass music, uk-bass]
+    negative_tags: []
+  - name: dub techno
+    playlist_name: "Genre - Dub Techno"
+    family: electronic
+    aliases: [dub-techno]
+    negative_tags: []
+  - name: minimal techno
+    playlist_name: "Genre - Minimal Techno"
+    family: electronic
+    aliases: [minimal]
+    negative_tags: []
+  - name: disco
+    playlist_name: "Genre - Disco"
+    family: electronic
+    aliases: [classic disco]
+    negative_tags: []
+  - name: nu disco
+    playlist_name: "Genre - Nu Disco"
+    family: electronic
+    aliases: [nu-disco, new disco]
+    negative_tags: []
+  - name: synthwave
+    playlist_name: "Genre - Synthwave"
+    family: electronic
+    aliases: [retrowave, outrun]
+    negative_tags: []
+  - name: vaporwave
+    playlist_name: "Genre - Vaporwave"
+    family: electronic
+    aliases: [vapourwave]
+    negative_tags: []
+  - name: jazz hiphop
+    playlist_name: "Genre - Jazz Hiphop"
+    family: hiphop
+    aliases: [jazz-hop, jazz hop, jazz rap, jazzy hip hop, instrumental hip-hop]
+    negative_tags: [trap metal]
+  - name: boom bap
+    playlist_name: "Genre - Boom Bap"
+    family: hiphop
+    aliases: [boombap, golden age hip hop]
+    negative_tags: []
+  - name: trap
+    playlist_name: "Genre - Trap"
+    family: hiphop
+    aliases: [trap music, atl trap]
+    negative_tags: []
+  - name: lo-fi hiphop
+    playlist_name: "Genre - Lo-Fi Hiphop"
+    family: hiphop
+    aliases: [lofi hiphop, lo-fi hip-hop, chillhop]
+    negative_tags: []
+  - name: neo soul
+    playlist_name: "Genre - Neo Soul"
+    family: rnb
+    aliases: [neosoul]
+    negative_tags: []
+  - name: alternative r&b
+    playlist_name: "Genre - Alternative R&B"
+    family: rnb
+    aliases: [alt r&b, alternative rnb, alt-rnb]
+    negative_tags: []
+  - name: funk
+    playlist_name: "Genre - Funk"
+    family: rnb
+    aliases: [funk music]
+    negative_tags: []
+  - name: soul
+    playlist_name: "Genre - Soul"
+    family: rnb
+    aliases: [soul music]
+    negative_tags: []
+  - name: post-rock
+    playlist_name: "Genre - Post-Rock"
+    family: rock
+    aliases: [post rock, postrock]
+    negative_tags: []
+  - name: math rock
+    playlist_name: "Genre - Math Rock"
+    family: rock
+    aliases: [math-rock]
+    negative_tags: []
+  - name: shoegaze
+    playlist_name: "Genre - Shoegaze"
+    family: rock
+    aliases: [shoegazing]
+    negative_tags: []
+  - name: dream pop
+    playlist_name: "Genre - Dream Pop"
+    family: rock
+    aliases: [dreampop]
+    negative_tags: []
+  - name: indie rock
+    playlist_name: "Genre - Indie Rock"
+    family: rock
+    aliases: [indie-rock]
+    negative_tags: []
+  - name: progressive rock
+    playlist_name: "Genre - Progressive Rock"
+    family: rock
+    aliases: [prog rock, prog]
+    negative_tags: []
+  - name: psychedelic rock
+    playlist_name: "Genre - Psychedelic Rock"
+    family: rock
+    aliases: [psych rock]
+    negative_tags: []
+  - name: krautrock
+    playlist_name: "Genre - Krautrock"
+    family: rock
+    aliases: [kosmische]
+    negative_tags: []
+  - name: noise rock
+    playlist_name: "Genre - Noise Rock"
+    family: rock
+    aliases: [noise-rock]
+    negative_tags: []
+  - name: emo
+    playlist_name: "Genre - Emo"
+    family: rock
+    aliases: [midwest emo]
+    negative_tags: []
+  - name: post-punk
+    playlist_name: "Genre - Post-Punk"
+    family: rock
+    aliases: [post punk]
+    negative_tags: []
+  - name: nu jazz
+    playlist_name: "Genre - Nu Jazz"
+    family: jazz
+    aliases: [nujazz, future jazz]
+    negative_tags: []
+  - name: acid jazz
+    playlist_name: "Genre - Acid Jazz"
+    family: jazz
+    aliases: [acid-jazz]
+    negative_tags: []
+  - name: jazz fusion
+    playlist_name: "Genre - Jazz Fusion"
+    family: jazz
+    aliases: [fusion, jazz-rock]
+    negative_tags: []
+  - name: modal jazz
+    playlist_name: "Genre - Modal Jazz"
+    family: jazz
+    aliases: [modal]
+    negative_tags: []
+  - name: bebop
+    playlist_name: "Genre - Bebop"
+    family: jazz
+    aliases: [bop]
+    negative_tags: []
+  - name: soul jazz
+    playlist_name: "Genre - Soul Jazz"
+    family: jazz
+    aliases: [soul-jazz]
+    negative_tags: []
+  - name: new age
+    playlist_name: "Genre - New Age"
+    family: ambient
+    aliases: [newage]
+    negative_tags: []
+  - name: modern classical
+    playlist_name: "Genre - Modern Classical"
+    family: classical
+    aliases: [contemporary classical]
+    negative_tags: []
+  - name: minimalism
+    playlist_name: "Genre - Minimalism"
+    family: classical
+    aliases: [minimalist classical]
+    negative_tags: []
+  - name: neoclassical
+    playlist_name: "Genre - Neoclassical"
+    family: classical
+    aliases: [neo classical, neo-classical]
+    negative_tags: []
+  - name: soundtrack
+    playlist_name: "Genre - Soundtrack"
+    family: soundtrack
+    aliases: [ost, film score, game music]
+    negative_tags: []
+  - name: world fusion
+    playlist_name: "Genre - World Fusion"
+    family: world
+    aliases: [world-fusion, global fusion]
+    negative_tags: []
+  - name: folk
+    playlist_name: "Genre - Folk"
+    family: world
+    aliases: [folk music, singer-songwriter]
+    negative_tags: []
+  - name: city pop
+    playlist_name: "Genre - City Pop"
+    family: pop
+    aliases: [citypop, japanese city pop]
+    negative_tags: []
+  - name: bossa nova
+    playlist_name: "Genre - Bossa Nova"
+    family: jazz
+    aliases: [bossanova]
+    negative_tags: []
