@@ -2,7 +2,7 @@ from dataclasses import dataclass
 
 from music_classify.adapters.base import NeteaseAdapter
 from music_classify.classifier import GenreClassifier
-from music_classify.metadata import MetadataCache
+from music_classify.metadata import MetadataCollector
 from music_classify.models import ClassificationStatus, GenreDecision, Song
 from music_classify.state import StateStore
 
@@ -25,7 +25,7 @@ class DryRunPipeline:
         self,
         adapter: NeteaseAdapter,
         store: StateStore,
-        metadata: MetadataCache,
+        metadata: MetadataCollector,
         classifier: GenreClassifier,
     ):
         self.adapter = adapter
@@ -42,7 +42,7 @@ class DryRunPipeline:
         review: list[PlannedPlaylistAddition] = []
 
         for song in new_songs:
-            decisions = self.classifier.classify(self.metadata.get_tags(song.netease_id))
+            decisions = self.classifier.classify(self.metadata.get_tags(song))
             for decision in decisions:
                 item = PlannedPlaylistAddition(song=song, decision=decision)
                 if decision.status == ClassificationStatus.CLASSIFIED:
