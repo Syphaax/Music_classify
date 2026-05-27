@@ -15,12 +15,17 @@ class AppConfig:
     auto_sync_threshold: float
     review_threshold: float
     dry_run: bool
+    adapter_mode: str
+    netease_base_url: str
+    netease_request_timeout_seconds: float
 
 
 def load_config(path: Path) -> AppConfig:
     data = _load_yaml(path)
     thresholds = data["thresholds"]
     fixtures = data["fixtures"]
+    adapter = data.get("adapter", {})
+    netease_http = adapter.get("netease_http", {})
     return AppConfig(
         database_path=Path(data["database_path"]),
         taxonomy_path=Path(data["taxonomy_path"]),
@@ -30,6 +35,11 @@ def load_config(path: Path) -> AppConfig:
         auto_sync_threshold=float(thresholds["auto_sync"]),
         review_threshold=float(thresholds["review"]),
         dry_run=bool(data["dry_run"]),
+        adapter_mode=str(adapter.get("mode", "fixture")),
+        netease_base_url=str(netease_http.get("base_url", "http://127.0.0.1:3000")),
+        netease_request_timeout_seconds=float(
+            netease_http.get("request_timeout_seconds", 10.0)
+        ),
     )
 
 

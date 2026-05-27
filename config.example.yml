@@ -2,6 +2,11 @@ database_path: music_classify.db
 taxonomy_path: genres.yml
 genre_playlist_prefix: "Genre - "
 dry_run: true
+adapter:
+  mode: fixture
+  netease_http:
+    base_url: http://127.0.0.1:3000
+    request_timeout_seconds: 10.0
 thresholds:
   auto_sync: 0.72
   review: 0.45
