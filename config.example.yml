@@ -13,3 +13,8 @@ thresholds:
 fixtures:
   liked_songs: fixtures/liked_songs.json
   metadata_cache: fixtures/metadata_cache.json
+metadata:
+  provider: cache
+  musicbrainz:
+    base_url: https://musicbrainz.org/ws/2
+    user_agent: MusicClassify/0.1.0
