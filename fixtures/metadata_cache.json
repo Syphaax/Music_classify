@@ -1,0 +1,14 @@
+{
+  "1001": [
+    {"source": "lastfm", "scope": "track", "tag": "jazz-hop", "weight": 1.0},
+    {"source": "lastfm", "scope": "track", "tag": "downtempo", "weight": 0.8},
+    {"source": "musicbrainz", "scope": "artist", "tag": "instrumental hip-hop", "weight": 0.5}
+  ],
+  "1002": [
+    {"source": "lastfm", "scope": "track", "tag": "post-rock", "weight": 1.0},
+    {"source": "discogs", "scope": "album", "tag": "math rock", "weight": 0.6}
+  ],
+  "1003": [
+    {"source": "lastfm", "scope": "artist", "tag": "ambient", "weight": 0.4}
+  ]
+}
