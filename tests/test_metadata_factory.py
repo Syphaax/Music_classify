@@ -3,6 +3,7 @@ from pathlib import Path
 from music_classify.cli import build_metadata_collector
 from music_classify.config import AppConfig
 from music_classify.metadata import CacheMetadataCollector
+from music_classify.musicbrainz import MusicBrainzMetadataCollector
 
 
 def _config(provider: str) -> AppConfig:
@@ -28,6 +29,12 @@ def test_build_metadata_collector_returns_cache_collector():
     collector = build_metadata_collector(_config("cache"))
 
     assert isinstance(collector, CacheMetadataCollector)
+
+
+def test_build_metadata_collector_returns_musicbrainz_collector():
+    collector = build_metadata_collector(_config("musicbrainz"))
+
+    assert isinstance(collector, MusicBrainzMetadataCollector)
 
 
 def test_build_metadata_collector_rejects_unknown_provider():

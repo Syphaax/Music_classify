@@ -7,6 +7,7 @@ from music_classify.adapters.netease_http import HttpNeteaseAdapter
 from music_classify.classifier import GenreClassifier
 from music_classify.config import AppConfig, load_config
 from music_classify.metadata import CacheMetadataCollector, MetadataCollector
+from music_classify.musicbrainz import MusicBrainzHttpClient, MusicBrainzMetadataCollector
 from music_classify.netease_http import NeteaseHttpClient
 from music_classify.pipeline import DryRunPipeline
 from music_classify.report import render_dry_run_report
@@ -30,6 +31,14 @@ def build_adapter(config: AppConfig) -> NeteaseAdapter:
 def build_metadata_collector(config: AppConfig) -> MetadataCollector:
     if config.metadata_provider == "cache":
         return CacheMetadataCollector(config.metadata_cache_path)
+    if config.metadata_provider == "musicbrainz":
+        return MusicBrainzMetadataCollector(
+            MusicBrainzHttpClient(
+                config.musicbrainz_base_url,
+                user_agent=config.musicbrainz_user_agent,
+                timeout_seconds=config.netease_request_timeout_seconds,
+            )
+        )
     raise ValueError(f"Unsupported metadata provider: {config.metadata_provider}")
 
 
