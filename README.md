@@ -43,3 +43,24 @@ music-classify dry-run --config config.local.yml
 ```
 
 This mode reads account, liked song IDs, and song details. It does not create playlists, add songs, delete songs, or modify the original liked playlist.
+
+## Metadata Providers
+
+The default metadata provider is the local fixture cache:
+
+```yaml
+metadata:
+  provider: cache
+```
+
+To use MusicBrainz for read-only recording tag lookup:
+
+```yaml
+metadata:
+  provider: musicbrainz
+  musicbrainz:
+    base_url: https://musicbrainz.org/ws/2
+    user_agent: MusicClassify/0.1.0
+```
+
+MusicBrainz does not require an API key for this lookup, but requests should identify the client with a clear `user_agent`. Live metadata lookups are read-only and do not modify NetEase playlists.
