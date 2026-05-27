@@ -31,6 +31,7 @@ def test_python_module_cli_prints_dry_run_report(
         "argv",
         ["music-classify", "dry-run", "--config", str(config_path)],
     )
+    monkeypatch.delitem(sys.modules, "music_classify.cli", raising=False)
 
     runpy.run_module("music_classify.cli", run_name="__main__")
 
